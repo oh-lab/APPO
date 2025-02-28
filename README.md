@@ -1,6 +1,6 @@
 #  APPO : Adversarial Preference-based Policy Optimization
 
-The official implementation for \<Adversarial Policy Optimization for Preference-based Reinforcement Learning\>
+The official implementation for \<Adversarial Policy Optimization for Offline Preference-based Reinforcement Learning\>
 
 ## Dependencies
 
